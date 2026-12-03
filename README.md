@@ -1,6 +1,19 @@
 ### Techie Oriname - <code>\<code\> ßlooded Developer</code>
 
-<p>Hello, my name is Oriname, I am a Software Engineer with 5+ years of experience in developing web based enterprise applications with special interest in server side services, tools/libraries, frameworks and presentation services. If you would like to chat, please send me a message on here, or find me on Twitter at <a href="http://www.twitter.com/techieoriname">@techieoriname</a>.</p>
+<p>Hello, I'm Miracle Oriname Abiola, also known as Techie Oriname. I'm a Software Engineer &amp; Mobile Engineer with 10 years of experience building web and mobile applications, with special interest in server side services, tools/libraries, frameworks and presentation services. I'm currently Lead Developer at D' Kings Men Media Ltd, building <a href="https://creamplatform.com">The CREAM Platform</a>. See my work at <a href="https://techieoriname.com">techieoriname.com</a>. If you would like to chat, please send me a message on here, or find me on Twitter at <a href="http://www.twitter.com/techieoriname">@techieoriname</a>.</p>
+
+## GameYard
+
+<a href="https://gameyard.africa">
+  <img src="https://gameyard.africa/og/gameyard.jpg" alt="GameYard: Whot, Ludo, Ayo, Chess, 8-Ball and Wahala Words" width="600">
+</a>
+
+<p>I created <a href="https://gameyard.africa">GameYard</a>: Whot, Ludo, Ayo, Chess, 8-Ball and Wahala Words, online with your paddies, on any smartphone. Join a room with an invite code or link, voice chat while you play, and let bots fill the empty seats.</p>
+
+<a href="https://gameyard.africa"><img src="https://img.shields.io/badge/Play%20on%20the%20web-0b3d27?logo=googlechrome&logoColor=white&style=for-the-badge"></a> <a href="https://play.google.com/store/apps/details?id=africa.gameyard.app"><img src="https://img.shields.io/badge/Google%20Play-0b3d27?logo=googleplay&logoColor=white&style=for-the-badge"></a> <a href="https://apps.apple.com/app/id6837354268"><img src="https://img.shields.io/badge/App%20Store-0b3d27?logo=apple&logoColor=white&style=for-the-badge"></a>
+
+## Open Source
+
   <a href="https://github.com/xpresserjs/framework">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=techieoriname&repo=framework">
   </a>
